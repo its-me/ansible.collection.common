@@ -25,6 +25,7 @@ build_ignore:
   - .gitignore
   - .gitmodules
   - '*.tar.gz'
+  - dist
   - roles/*/.git
   - roles/*/.github
   - roles/*/.gitignore
