@@ -1,0 +1,20 @@
+name: ansible-lint
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ansible-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: true
+      - name: Run ansible-lint
+        run: docker run --rm -v "$PWD:/work" -w /work ghcr.io/its-me/ansible-lint:latest
