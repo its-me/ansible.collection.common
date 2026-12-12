@@ -1,0 +1,30 @@
+name: publish
+
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    container: ghcr.io/its-me/archlinux:ansible
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: true
+      - name: Check tag matches collection version
+        run: |
+          version=$(sed -n 's/^version: *//p' galaxy.yml)
+          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match galaxy.yml version $version, expected v$version"
+            exit 1
+          fi
+      - name: Build collection
+        run: ansible-galaxy collection build --output-path dist
+      - name: Publish collection
+        env:
+          GALAXY_API_KEY: ${{ secrets.GALAXY_API_KEY }}
+        run: ansible-galaxy collection publish dist/*.tar.gz --token "$GALAXY_API_KEY"
