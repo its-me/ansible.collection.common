@@ -1,3 +1,6 @@
 [submodule "roles/apt"]
 	path = roles/apt
 	url = https://github.com/its-me/ansible.role.apt.git
+[submodule "tools"]
+	path = tools
+	url = https://github.com/its-me/ansible.tools.git

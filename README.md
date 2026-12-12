@@ -1,10 +1,20 @@
 # ansible collection common
 
-Common roles for Debian server management.
+Common roles and playbooks for Debian server management.
 
 ## Roles
 
 - **[apt](roles/apt)** — Manages APT on Debian: repositories, keys, pinning and package installation.
+
+## Tools
+
+Standalone playbooks in [tools](tools):
+
+- **add-swap.yaml** — Creates and persists a swap file sized from RAM, idempotently.
+- **rename-user.yaml** — Renames a user (default: `debian`), its group, home directory and sudo rights.
+- **upgrade.yaml** — Safe APT upgrade with autoremove/autoclean, warning about packages kept back.
+
+Run them from the `tools` directory, see its [README](tools/README.md) for usage.
 
 ## Installation
 
@@ -45,7 +55,7 @@ See each role's README for its variables.
 
 ## Development
 
-Roles are included as git submodules; clone with:
+Roles and tools are included as git submodules; clone with:
 
 ```bash
 git clone --recurse-submodules https://github.com/its-me/ansible.collection.common.git
