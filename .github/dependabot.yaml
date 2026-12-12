@@ -16,4 +16,4 @@ updates:
   - package-ecosystem: gitsubmodule  # zizmor: ignore[dependabot-cooldown]
     directory: /
     schedule:
-      interval: weekly
+      interval: daily
