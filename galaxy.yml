@@ -1,7 +1,7 @@
 ---
 namespace: its_me
 name: common
-version: 0.2.1
+version: 0.3.0
 readme: README.md
 authors:
   - Sergey Kanafyev
@@ -16,6 +16,7 @@ tags:
   - system
 dependencies:
   ansible.posix: '>=1.0.0'
+  community.general: '>=1.0.0'
 repository: https://github.com/its-me/ansible.collection.common
 documentation: https://github.com/its-me/ansible.collection.common#readme
 homepage: https://github.com/its-me/ansible.collection.common

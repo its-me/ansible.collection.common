@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0
+
+- Add `base` role.
+- Add `community.general` dependency.
+
 ## 0.2.1
 
 - Add Ansible managed header with last change time to `apt` role templates.
