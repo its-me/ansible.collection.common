@@ -1,10 +1,10 @@
 ---
 namespace: its_me
 name: common
-version: 0.1.0
+version: 0.1.1
 readme: README.md
 authors:
-  - its-me
+  - Sergey Kanafyev
 description: Common roles for Debian server management
 license:
   - GPL-3.0-or-later
