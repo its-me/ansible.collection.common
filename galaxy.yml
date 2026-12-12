@@ -1,0 +1,30 @@
+---
+namespace: its_me
+name: common
+version: 0.1.0
+readme: README.md
+authors:
+  - its-me
+description: Common roles for Debian server management
+license:
+  - GPL-3.0-or-later
+tags:
+  - apt
+  - debian
+  - linux
+  - packages
+  - system
+dependencies: {}
+repository: https://github.com/its-me/ansible.collection.common
+documentation: https://github.com/its-me/ansible.collection.common#readme
+homepage: https://github.com/its-me/ansible.collection.common
+issues: https://github.com/its-me/ansible.collection.common/issues
+build_ignore:
+  - .ansible
+  - .github
+  - .gitignore
+  - .gitmodules
+  - '*.tar.gz'
+  - roles/*/.git
+  - roles/*/.github
+  - roles/*/.gitignore
