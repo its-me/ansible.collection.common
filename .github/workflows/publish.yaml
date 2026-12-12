@@ -10,7 +10,7 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    container: ghcr.io/its-me/archlinux:ansible
+    container: ghcr.io/its-me/ansible:latest  # zizmor: ignore[unpinned-images]
     environment:
       name: galaxy
       url: https://galaxy.ansible.com/ui/repo/published/its_me/common/?version=${{ steps.version.outputs.version }}

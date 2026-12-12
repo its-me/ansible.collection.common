@@ -17,4 +17,4 @@ jobs:
         with:
           submodules: true
       - name: Run ansible-lint
-        run: docker run --rm -v "$PWD:/work" -w /work ghcr.io/its-me/ansible-lint:latest
+        run: docker run --rm -v "$PWD:/work" -w /work ghcr.io/its-me/ansible:lint
