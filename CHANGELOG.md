@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Add Ansible managed header with last change time to `apt` role templates.
+
 ## 0.2.0
 
 - Add `tools` playbooks: `add-swap`, `rename-user` and `upgrade`.
