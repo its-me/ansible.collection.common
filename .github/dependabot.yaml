@@ -13,9 +13,7 @@ updates:
           - version-update:semver-minor
           - version-update:semver-patch
 
-  - package-ecosystem: gitsubmodule
+  - package-ecosystem: gitsubmodule  # zizmor: ignore[dependabot-cooldown]
     directory: /
     schedule:
       interval: weekly
-    cooldown:
-      default-days: 7
