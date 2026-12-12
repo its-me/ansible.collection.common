@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1
+
+- Rename `apt` role settings file to `99-recommends`, removing the file with the old name.
+- Rename `base` role drop-ins to `00-access.conf` for SSH and `99-dns.conf` for systemd-resolved.
+
 ## 0.3.0
 
 - Add `base` role.
