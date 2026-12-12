@@ -11,17 +11,22 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     container: ghcr.io/its-me/archlinux:ansible
+    environment:
+      name: galaxy
+      url: https://galaxy.ansible.com/ui/repo/published/its_me/common/?version=${{ steps.version.outputs.version }}
     steps:
       - uses: actions/checkout@v7
         with:
           submodules: true
       - name: Check tag matches collection version
+        id: version
         run: |
           version=$(sed -n 's/^version: *//p' galaxy.yml)
           if [ "v$version" != "$GITHUB_REF_NAME" ]; then
             echo "::error::Tag $GITHUB_REF_NAME does not match galaxy.yml version $version, expected v$version"
             exit 1
           fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
       - name: Build collection
         run: ansible-galaxy collection build --output-path dist
       - name: Publish collection
