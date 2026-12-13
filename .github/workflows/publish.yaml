@@ -10,7 +10,6 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    container: ghcr.io/its-me/ansible:latest  # zizmor: ignore[unpinned-images]
     environment:
       name: galaxy
       url: https://galaxy.ansible.com/ui/repo/published/its_me/common/?version=${{ steps.version.outputs.version }}
@@ -27,9 +26,12 @@ jobs:
             exit 1
           fi
           echo "version=$version" >> "$GITHUB_OUTPUT"
-      - name: Build collection
-        run: ansible-galaxy collection build --output-path dist
-      - name: Publish collection
+      - name: Build and publish collection
+        uses: its-me/action.ansible@v0
         env:
           GALAXY_API_KEY: ${{ secrets.GALAXY_API_KEY }}
-        run: ansible-galaxy collection publish dist/*.tar.gz --token "$GALAXY_API_KEY"
+        with:
+          env: GALAXY_API_KEY
+          run: |
+            ansible-galaxy collection build --output-path dist
+            ansible-galaxy collection publish dist/*.tar.gz --token "$GALAXY_API_KEY"
