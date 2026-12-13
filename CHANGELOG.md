@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2
+
+- Install `base` role packages through its `apt` role dependency, which sets up the APT sources first.
+
 ## 0.3.1
 
 - Rename `apt` role settings file to `99-recommends`, removing the file with the old name.
