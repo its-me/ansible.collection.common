@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.3
+
+- Rename `apt` role expired key settings file to `99-allowexpired`.
+- Read facts from `ansible_facts` in the `apt` role, avoiding the `INJECT_FACTS_AS_VARS` deprecation warning.
+
 ## 0.3.2
 
 - Install `base` role packages through its `apt` role dependency, which sets up the APT sources first.
