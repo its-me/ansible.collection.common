@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0
+
+- Add `users` role.
+
 ## 0.3.3
 
 - Rename `apt` role expired key settings file to `99-allowexpired`.
