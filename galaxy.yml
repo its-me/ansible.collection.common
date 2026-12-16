@@ -14,6 +14,7 @@ tags:
   - linux
   - packages
   - system
+  - users
 dependencies:
   ansible.posix: '>=1.0.0'
   community.general: '>=1.0.0'
@@ -31,6 +32,8 @@ build_ignore:
   - roles/*/.git
   - roles/*/.github
   - roles/*/.gitignore
+  - roles/*/.ansible-lint
+  - roles/*/molecule
   - tools/.git
   - tools/.github
   - tools/.gitignore

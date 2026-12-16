@@ -6,6 +6,7 @@ Common roles and playbooks for Debian server management.
 
 - **[apt](roles/apt)** — Manages APT on Debian: repositories, keys, pinning and package installation.
 - **[base](roles/base)** — Configures base settings on Debian: hostname, locale, timezone, SSH, DNS and packages.
+- **[users](roles/users)** — Manages users, groups, SSH authorized keys and sudo access on Debian.
 
 ## Tools
 

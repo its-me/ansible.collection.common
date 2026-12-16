@@ -1,0 +1,4 @@
+---
+# Molecule scenarios are linted and run in their role repositories
+exclude_paths:
+  - roles/*/molecule/

@@ -7,3 +7,6 @@
 [submodule "roles/base"]
 	path = roles/base
 	url = https://github.com/its-me/ansible.role.base.git
+[submodule "roles/users"]
+	path = roles/users
+	url = https://github.com/its-me/ansible.role.users.git
