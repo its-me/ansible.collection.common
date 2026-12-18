@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.1
+
+- Add an `Ansible managed` header to the files the `apt`, `users` and `sysctl` roles and the `rename-user` playbook write.
+- Use the `containers` driver in the Molecule scenarios, so they run under Docker or Podman.
+
 ## 0.5.0
 
 - Add `sysctl` role.
