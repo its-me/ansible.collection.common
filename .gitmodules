@@ -10,3 +10,6 @@
 [submodule "roles/users"]
 	path = roles/users
 	url = https://github.com/its-me/ansible.role.users.git
+[submodule "roles/sysctl"]
+	path = roles/sysctl
+	url = https://github.com/its-me/ansible.role.sysctl.git

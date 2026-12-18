@@ -13,6 +13,7 @@ tags:
   - debian
   - linux
   - packages
+  - sysctl
   - system
   - users
 dependencies:
