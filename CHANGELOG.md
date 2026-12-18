@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.1
+
+- Stop removing the old `99recommends` settings file in the `apt` role.
+- Add Molecule scenarios to the `apt` and `base` roles.
+
 ## 0.4.0
 
 - Add `users` role.
