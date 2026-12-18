@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0
+
+- Add `sysctl` role.
+
 ## 0.4.2
 
 - Name the sudoers file `95-<user>` in the `rename-user` playbook, matching the `users` role.
