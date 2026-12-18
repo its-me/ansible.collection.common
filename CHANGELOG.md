@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.2
+
+- Name the sudoers file `95-<user>` in the `rename-user` playbook, matching the `users` role.
+
 ## 0.4.1
 
 - Stop removing the old `99recommends` settings file in the `apt` role.
