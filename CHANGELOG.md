@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0
+
+- Add `vnstat` role.
+
 ## 0.5.1
 
 - Add an `Ansible managed` header to the files the `apt`, `users` and `sysctl` roles and the `rename-user` playbook write.
