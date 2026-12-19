@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0
+
+- Add `postgresql` role.
+
 ## 0.7.1
 
 - Read the managed header from the `ansible_managed` variable in the `sysctl` role and the `rename-user` playbook, instead of the `DEFAULT_MANAGED_STR` setting deprecated in ansible-core 2.22 and removed in 2.23.
