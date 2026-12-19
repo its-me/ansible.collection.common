@@ -11,6 +11,7 @@ license:
 tags:
   - apt
   - debian
+  - firewall
   - linux
   - monitoring
   - packages
