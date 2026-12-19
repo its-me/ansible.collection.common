@@ -8,6 +8,7 @@ Common roles and playbooks for Debian server management.
 - **[base](roles/base)** — Configures base settings on Debian: hostname, locale, timezone, SSH, DNS and packages.
 - **[sysctl](roles/sysctl)** — Manages kernel parameters on Debian with sysctl.
 - **[users](roles/users)** — Manages users, groups, SSH authorized keys and sudo access on Debian.
+- **[vnstat](roles/vnstat)** — Installs and configures the vnStat network traffic monitor on Debian.
 
 ## Tools
 

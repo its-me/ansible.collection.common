@@ -13,3 +13,6 @@
 [submodule "roles/sysctl"]
 	path = roles/sysctl
 	url = https://github.com/its-me/ansible.role.sysctl.git
+[submodule "roles/vnstat"]
+	path = roles/vnstat
+	url = https://github.com/its-me/ansible.role.vnstat.git
