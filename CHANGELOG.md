@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.0
+
+- Add `facts` role.
+
 ## 0.9.0
 
 - Disable recommended and suggested packages by default in the `apt` role, with `apt_install_recommends` and `apt_install_suggests` set to `false`; the role now always writes `/etc/apt/apt.conf.d/99-recommends`.
