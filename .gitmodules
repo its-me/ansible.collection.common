@@ -22,3 +22,6 @@
 [submodule "roles/postgresql"]
 	path = roles/postgresql
 	url = https://github.com/its-me/ansible.role.postgresql.git
+[submodule "roles/facts"]
+	path = roles/facts
+	url = https://github.com/its-me/ansible.role.facts.git

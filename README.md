@@ -6,6 +6,7 @@ Common roles and playbooks for Debian server management.
 
 - **[apt](roles/apt)** — Manages APT on Debian: repositories, keys, pinning and package installation.
 - **[base](roles/base)** — Configures base settings on Debian: hostname, locale, timezone, SSH, DNS and packages.
+- **[facts](roles/facts)** — Writes custom local facts to `/etc/ansible/facts.d` on Debian, readable by root only, for other roles to call.
 - **[nftables](roles/nftables)** — Manages an nftables firewall on Debian.
 - **[postgresql](roles/postgresql)** — Installs and configures a PostgreSQL server from the PostgreSQL repository on Debian, with settings derived from its resources.
 - **[sysctl](roles/sysctl)** — Manages kernel parameters on Debian with sysctl.

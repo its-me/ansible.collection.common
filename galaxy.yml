@@ -12,6 +12,7 @@ tags:
   - apt
   - database
   - debian
+  - facts
   - firewall
   - linux
   - monitoring
