@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.0
+
+- Disable recommended and suggested packages by default in the `apt` role, with `apt_install_recommends` and `apt_install_suggests` set to `false`; the role now always writes `/etc/apt/apt.conf.d/99-recommends`.
+- Add counters to the rules and chain policies of the `nftables` role.
+- Write `60-connections.conf` in the `postgresql` role only when `postgresql_listen_addresses` or `postgresql_max_connections` is given, and remove it otherwise.
+
 ## 0.8.0
 
 - Add `postgresql` role.
