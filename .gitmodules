@@ -25,3 +25,6 @@
 [submodule "roles/facts"]
 	path = roles/facts
 	url = https://github.com/its-me/ansible.role.facts.git
+[submodule "roles/nginx"]
+	path = roles/nginx
+	url = https://github.com/its-me/ansible.role.nginx.git

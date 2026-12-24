@@ -8,6 +8,7 @@ Common roles and playbooks for Debian server management.
 - **[base](roles/base)** — Configures base settings on Debian: hostname, locale, timezone, SSH, DNS and packages.
 - **[facts](roles/facts)** — Writes custom local facts to `/etc/ansible/facts.d` on Debian, readable by root only, for other roles to call.
 - **[nftables](roles/nftables)** — Manages an nftables firewall on Debian.
+- **[nginx](roles/nginx)** — Installs nginx on Debian, configures it in `nginx.conf` and manages its sites.
 - **[postgresql](roles/postgresql)** — Installs and configures a PostgreSQL server from the PostgreSQL repository on Debian, with settings derived from its resources.
 - **[sysctl](roles/sysctl)** — Manages kernel parameters on Debian with sysctl.
 - **[users](roles/users)** — Manages users, groups, SSH authorized keys and sudo access on Debian.
