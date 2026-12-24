@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.0
+
+- Add `nginx` role.
+
 ## 0.10.0
 
 - Add `facts` role.
